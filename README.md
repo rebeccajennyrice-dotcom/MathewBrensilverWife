@@ -1,7 +1,7 @@
 # MathewBrensilverWife
 We are a group of individuals that are commited to the truth. After clicking on this link you might regret it but its for the best if you know the real Mathew Brensilver.
 echo "# MathewBrensilverWife" >> README.md
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -13,23 +13,34 @@ echo "# MathewBrensilverWife" >> README.md
       background: #f5f5f5;
       text-align: center;
       padding: 50px;
-    }
-    h1 {
       color: #333;
     }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
     .content {
-      margin-top: 20px;
+      font-size: 1.2em;
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.6;
     }
     .image {
-      margin-top: 30px;
+      margin-top: 40px;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
     }
   </style>
 </head>
 <body>
-  <h1>Welcome to Mathew Brensilver's Wife’s Official Page</h1>
+  <h1>Mathew Brensilver's Wife</h1>
   <div class="content">
-    <p>This is a playful tribute. We admire wisdom, love, and all things Brensilverian.</p>
-    <p>Stay tuned for more stories, quotes, and fun facts!</p>
+    <p>We are a group of individuals that wanted to share the truth.</p>
+    <p>This site exists to explore hidden stories, ask hard questions, and shine light where others won't.</p>
+    <p>Stay curious. Stay open. Stay true.</p>
   </div>
   <div class="image">
     <img src="https://placekitten.com/400/300" alt="placeholder image" />
